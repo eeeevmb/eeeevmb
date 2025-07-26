@@ -1,6 +1,4 @@
-- ordinary student
-- learning java development☕️
-- ~~anime lover~~
+vibe coding enjoyer
 <!--
 **eeeevmb/eeeevmb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
