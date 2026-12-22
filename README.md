@@ -1,3 +1,5 @@
+<img src="./cat.png" width=240px align="right" alt="cat"/>
+
 ✨ **About**
 - Student majoring in Computer Science
 - Java Developer, learning React
