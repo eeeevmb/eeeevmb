@@ -1,4 +1,8 @@
-vibe coding enjoyer
+✨ **About**
+- Student majoring in Computer Science
+- Java Developer, learning React
+- Lang: Chinese, English (not so fluent🥲)
+- Email: `ZWVlZXZtYjExMjNAZ21haWwuY29tCg==`
 <!--
 **eeeevmb/eeeevmb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
